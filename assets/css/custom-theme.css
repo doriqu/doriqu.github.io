@@ -1275,8 +1275,9 @@ body:has(.about-editorial) .post-header {
 .project-media .project-preview {
   opacity: 0;
 }
-.project-media:hover .project-poster,
-.project-media:focus-visible .project-poster {
+/* Hide the poster only when a preview video is playing; cards without a preview keep their image. */
+.project-media:hover:has(.project-preview.is-loaded) .project-poster,
+.project-media:focus-visible:has(.project-preview.is-loaded) .project-poster {
   opacity: 0;
 }
 .project-media:hover .project-preview.is-loaded,
