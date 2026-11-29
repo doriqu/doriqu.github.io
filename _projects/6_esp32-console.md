@@ -8,7 +8,7 @@ importance: 6
 featured: false
 context: "Hackathon team · Arduino Days 2026"
 summary: "Handheld ESP32 console with 9 games and AI opponents, built in 24 hours at Arduino Days 2026; 1st Prize."
-image: /assets/img/projects/console-poster.jpg
+image: /assets/img/projects/console.svg
 tags: [ESP32, C++, Minimax, Game AI, State machine, EEPROM]
 github: "https://github.com/Powellfgn17/ArduBoy"
 order: 6
