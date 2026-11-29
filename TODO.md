@@ -5,7 +5,7 @@
 - `_pages/involvement.md`: add masterclass/workshop topics and numbers if desired; verify the WAAW Foundation UAC Chapter description, MA64 Robotics role/dates/location, and Sirius Aero Lab role/dates/description.
 - `_projects/3_xarm-pick-and-place.md`: confirm vision method and Donald's role; README says YOLO + OpenCV, while older portfolio wording differed.
 - `_projects/5_stanley-controller.md`: confirm test scope and current status.
-- Replace SVG image placeholders in `_projects/3_xarm-pick-and-place.md`, `_projects/5_stanley-controller.md`, `_projects/7_remote-vehicle.md`, `_projects/8_hydraulic-arm.md`, `_projects/9_surveillance-radar.md` with photos/screenshots.
+- Replace SVG image placeholders in `_projects/3_xarm-pick-and-place.md`, `_projects/5_stanley-controller.md`, `_projects/7_remote-vehicle.md`, `_projects/8_hydraulic-arm.md` with photos/screenshots.
 - `_data/socials.yml`: confirm final LinkedIn URL.
 - `_pages/awards.md`: provide certificate files if they should be linked.
 - `assets/pdf/CV_Donald_OKE.pdf`: confirm it is the current CV.
