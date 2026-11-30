@@ -1173,8 +1173,8 @@ body {
   margin: 0;
 }
 .todo {
-  display: inline-block;
-  white-space: nowrap;
+  display: inline;
+  white-space: normal;
 }
 .custom-site :is(p, li, time, span) {
   overflow-wrap: normal;
