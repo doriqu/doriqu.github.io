@@ -1829,7 +1829,7 @@ html[data-theme="light"] .theme-icon-moon {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 14px;
-  max-width: 720px;
+  max-width: 360px;
   margin: 16px 0 6px;
 }
 .entry-figures figure {
@@ -1848,4 +1848,27 @@ html[data-theme="light"] .theme-icon-moon {
   color: var(--muted);
   font-size: 0.82rem;
   line-height: 1.45;
+}
+
+/* Organization logo shown as a small sticker before a timeline title */
+.org-logo {
+  display: inline-block;
+  width: 30px;
+  height: 30px;
+  margin: 0 10px 0 0;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: #fff;
+  object-fit: contain;
+  vertical-align: middle;
+  position: relative;
+  top: -2px;
+}
+@media (max-width: 600px) {
+  .org-logo {
+    width: 26px;
+    height: 26px;
+    margin-right: 8px;
+  }
 }
