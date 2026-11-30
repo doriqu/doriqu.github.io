@@ -560,6 +560,10 @@ html {
   font-size: 0.95rem;
   line-height: 1.5;
 }
+/* Page descriptions only repeat the title on screen; keep them for search and link previews, hide them visually. */
+.post-header .post-description {
+  display: none;
+}
 .custom-site h1 {
   font-size: clamp(2.5rem, 4vw, 3rem);
   font-weight: 650;
