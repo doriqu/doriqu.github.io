@@ -1,0 +1,139 @@
+% CV - Donald Riquelme Djidjoho OKE
+% One-column, ATS-friendly layout (Jake's Resume style), pdfLaTeX.
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[a4paper,margin=0.5in,top=0.4in,bottom=0.4in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{charter}
+\usepackage[protrusion=true,expansion=true]{microtype}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[hidelinks,pdftitle={CV - Donald Riquelme Djidjoho OKE},pdfauthor={Donald Riquelme Djidjoho OKE}]{hyperref}
+
+\definecolor{accent}{HTML}{1F4E79}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0pt}
+\linespread{0.97}
+
+% Section headings: small caps, rule underneath
+\titleformat{\section}{\large\bfseries\color{accent}\raggedright}{}{0em}{}[\vspace{-3pt}\color{accent}\titlerule]
+\titlespacing*{\section}{0pt}{5pt}{3pt}
+
+\setlist[itemize]{leftmargin=1.1em,itemsep=0pt,topsep=1pt,parsep=0pt,label=\textbullet}
+
+% \entry{Title}{Right}{Subtitle}{Right2}
+\newcommand{\entry}[4]{%
+  \begin{tabularx}{\linewidth}{@{}X@{\hspace{1em}}r@{}}
+    \textbf{#1} & #2 \\
+    \textit{#3} & \textit{\small #4} \\
+  \end{tabularx}\vspace{-1pt}}
+% \entryone{Title}{Right}
+\newcommand{\entryone}[2]{%
+  \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{1em}}r@{}}
+    #1 & #2 \\
+  \end{tabularx}\vspace{-1pt}}
+
+\begin{document}
+
+%-------------------------------- HEADER
+\begin{center}
+  {\huge\bfseries Donald Riquelme Djidjoho OKE}\\[2pt]
+  {\large Electrical Engineering Student \,·\, Robot Kinematics, Control and Embedded Systems}\\[3pt]
+  \small
+  \href{mailto:okedonald790@gmail.com}{okedonald790@gmail.com} \,|\,
+  Portfolio: \href{https://doriqu.github.io}{doriqu.github.io} \,|\,
+  \href{https://github.com/doriqu}{github.com/doriqu} \,|\,
+  \href{https://www.linkedin.com/in/donald-oke}{linkedin.com/in/donald-oke} \,|\,
+  Abomey-Calavi, Benin
+\end{center}
+\vspace{-6pt}
+
+\textbf{Research interests:} robots that operate where humans cannot go or see clearly; robot kinematics and
+control, mobile and multi-robot systems, and the embedded electronics that run them.
+
+%-------------------------------- EDUCATION
+\section{Education}
+\entry{École Polytechnique d'Abomey-Calavi (EPAC), University of Abomey-Calavi}{Abomey-Calavi, Benin}
+      {Engineering degree in Electrical Engineering \,·\, currently in 4th year of 5}{Oct 2023 -- expected 2028}
+\begin{itemize}
+  \item \textbf{Coursework:} Feedback Control, Sampled-Data Control, Real-Time DSP, Sensors and Instrumentation,
+        Power Electronics, AC Machines, Digital and Analog Electronics, Object-Oriented Programming (C++).
+\end{itemize}
+\entry{Lycée Technique et Professionnel de Porto-Novo (LTP-PN)}{Porto-Novo, Benin}
+      {Baccalauréat F3 in Electrotechnics \,·\, CAP and DT in Electricity}{2020 -- 2023}
+\begin{itemize}
+  \item \textbf{Ranked 1st nationwide} at the 2023 Baccalauréat F3 (17.87/20), with honors.
+\end{itemize}
+
+%-------------------------------- PROJECTS
+\section{Selected Projects}
+\entry{DOFBOT IK Explorer \normalfont\textit{-- analytical and numerical inverse kinematics of a 5-DOF arm}}
+      {2026}
+      {Python, NumPy, Matplotlib \,·\, solo project}{\href{https://github.com/doriqu/dofbot-ik-explorer}{github.com/doriqu/dofbot-ik-explorer}}
+\begin{itemize}
+  \item Derived the kinematic model from the URDF (DH chain) and an analytical IK solver (law of cosines) that
+        outputs servo commands directly, without the vendor IK library.
+  \item Reached targets behind the robot despite the base's 0--180° range with a mirror construction
+        ($s \rightarrow 180^\circ - s$ on J2--J4): 300/300 random targets solved, 161 behind the robot.
+  \item Beat a damped-least-squares Jacobian solver (0.013 vs 7.8\,mm median residual, 0.87 vs 11.8\,ms per call);
+        deployed on the physical DOFBOT; technical report and 3D visualizer.
+\end{itemize}
+
+\entry{Color Cube Sorter \normalfont\textit{-- automatic conveyor sorting line with camera and IoT dashboard}}
+      {2026}
+      {ESP32, C++, FreeRTOS, HSV vision, Blynk \,·\, project lead}{\href{https://github.com/doriqu/color-cube-sorter}{github.com/doriqu/color-cube-sorter}}
+\begin{itemize}
+  \item Led a club team; designed the electronics and dual-core non-blocking firmware (ESP32, XIAO ESP32-S3 camera,
+        stepper conveyor, servo bin) with HSV color detection, FIFO tracking of up to 10 cubes, fail-safe stop on
+        unknown colors and watchdog; presented the system at IGE Day.
+\end{itemize}
+
+\entry{Pick-and-Place Planning with MoveIt \normalfont\textit{-- final project, MA64 Robotics Fall School}}
+      {Oct -- Nov 2026}
+      {ROS 2, MoveIt, Gazebo, Python \,·\, two-month training: DH, geometric and numerical IK, URDF}{}
+\begin{itemize}
+  \item Programmed a simulated 6-DOF arm to stack a four-cube tower and build a three-piece bridge behind a 25\,cm
+        wall, with final positions within 1\,mm; computed the IK and wrist-center point of every grasp, and combined
+        Pilz PTP and LIN motions with free-space planning (LIBRE) to clear the wall.
+\end{itemize}
+
+%-------------------------------- EXPERIENCE
+\section{Experience}
+\entry{UAV Design Intern}{Aug 2026 -- Sep 2026}
+      {Sirius Space Association \,·\, Sèmè City Open Park, Cotonou, Benin}{6 weeks}
+\begin{itemize}
+  \item Long-endurance fixed-wing surveillance drone: aerodynamic and stability analysis (XFLR5), dynamic analysis
+        (MATLAB), motor selection, power budget and battery sizing, electronic schematic (KiCad).
+\end{itemize}
+
+
+%-------------------------------- LEADERSHIP
+\section{Leadership and Outreach}
+\entryone{\textbf{Secretary, IEEE UAC Student Branch} -- helps organize technical masterclasses and hands-on workshops}{Sep 2026 -- Present}
+\entryone{\textbf{Head, Industrial Computing Club}, Amicale IGE, EPAC -- leads hands-on activities in automation and embedded systems}{Apr 2026 -- Present}
+\entryone{\textbf{Member, MA64 Robotics} -- co-organized the first ROS Meetup Benin (Aug 2026); tested a Stanley
+          path-tracking controller in simulation for a person-following indoor robot}{Aug 2026 -- Present}
+\entryone{\textbf{Aero Lab Member, Sirius Space Association} -- helped organize Benin's first astronomy festival,
+          ``Le Bénin sous les étoiles'' (May 2026), and ran its rockets stand}{Mar 2026 -- Present}
+\entryone{\textbf{Member, WAAW Foundation UAC Chapter} -- STEM outreach in secondary schools}{Nov 2026 -- Present}
+
+%-------------------------------- AWARDS
+\section{Awards and Scholarships}
+\entryone{\textbf{Fondation Vallet Scholarship} -- merit scholarship for ranking 1st nationwide at the Bac F3}{2023 -- Present}
+\entryone{\textbf{1st Prize, Arduino Days 2026} (TEKBOT Robotics, Cotonou) -- 9-game ESP32 console with game AI (minimax), built in 24\,h}{Mar 2026}
+
+%-------------------------------- SKILLS
+\section{Skills}
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+  \textbf{Robotics}\hspace{1.2em}       & ROS 2, MoveIt, Gazebo, URDF, forward and inverse kinematics (DH, analytical, DLS) \\
+  \textbf{Programming}                  & Python (NumPy, Matplotlib), C / C++, MATLAB / Simulink, Git, Linux, Docker \\
+  \textbf{Embedded and design}\hspace{1.2em} & ESP32, Arduino, FreeRTOS, UART, I2C, LoRaWAN, Blynk; KiCad, Proteus, Fusion 360, XFLR5 \\
+  \textbf{Languages}                    & French (native), English (B2, working proficiency) \\
+  \textbf{Interests}                    & Go, martial arts, drawing, crowd psychology and collective behavior \\
+\end{tabularx}
+
+\end{document}
