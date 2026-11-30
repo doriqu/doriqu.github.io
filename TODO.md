@@ -6,5 +6,4 @@
 - `_projects/3_stanley-controller.md`: confirm test scope and current status.
 - Replace SVG image placeholders in `_projects/4_xarm-pick-and-place.md`, `_projects/3_stanley-controller.md`, `_projects/6_remote-vehicle.md`, `_projects/7_hydraulic-arm.md` with photos/screenshots.
 - `_data/socials.yml`: confirm final LinkedIn URL.
-- `_pages/awards.md`: provide certificate files if they should be linked.
 - `assets/pdf/CV_Donald_OKE.pdf`: confirm it is the current CV.
