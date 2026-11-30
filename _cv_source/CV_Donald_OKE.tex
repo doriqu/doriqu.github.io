@@ -21,19 +21,19 @@
 
 % Section headings: small caps, rule underneath
 \titleformat{\section}{\large\bfseries\color{accent}\raggedright}{}{0em}{}[\vspace{-3pt}\color{accent}\titlerule]
-\titlespacing*{\section}{0pt}{5pt}{3pt}
+\titlespacing*{\section}{0pt}{7pt}{3pt}
 
 \setlist[itemize]{leftmargin=1.1em,itemsep=0pt,topsep=1pt,parsep=0pt,label=\textbullet}
 
 % \entry{Title}{Right}{Subtitle}{Right2}
 \newcommand{\entry}[4]{%
-  \begin{tabularx}{\linewidth}{@{}X@{\hspace{1em}}r@{}}
+  \vspace{2pt}\begin{tabularx}{\linewidth}{@{}X@{\hspace{1em}}r@{}}
     \textbf{#1} & #2 \\
     \textit{#3} & \textit{\small #4} \\
   \end{tabularx}\vspace{-1pt}}
 % \entryone{Title}{Right}
 \newcommand{\entryone}[2]{%
-  \begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{1em}}r@{}}
+  \vspace{1.5pt}\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}X@{\hspace{1em}}r@{}}
     #1 & #2 \\
   \end{tabularx}\vspace{-1pt}}
 
@@ -60,7 +60,7 @@ control, mobile and multi-robot systems, and the embedded electronics that run t
 \entry{École Polytechnique d'Abomey-Calavi (EPAC), University of Abomey-Calavi}{Abomey-Calavi, Benin}
       {Engineering degree in Electrical Engineering \,·\, currently in 4th year of 5}{Oct 2023 -- expected 2028}
 \begin{itemize}
-  \item \textbf{Coursework:} Feedback Control, Sampled-Data Control, Real-Time DSP, Sensors and Instrumentation,
+  \item \textbf{Coursework:} Feedback Control, Sampled-Data Control, Sensors and Instrumentation,
         Power Electronics, AC Machines, Digital and Analog Electronics, Object-Oriented Programming (C++).
 \end{itemize}
 \entry{Lycée Technique et Professionnel de Porto-Novo (LTP-PN)}{Porto-Novo, Benin}
@@ -129,9 +129,10 @@ control, mobile and multi-robot systems, and the embedded electronics that run t
 %-------------------------------- SKILLS
 \section{Skills}
 \begin{tabularx}{\linewidth}{@{}l X@{}}
-  \textbf{Robotics}\hspace{1.2em}       & ROS 2, MoveIt, Gazebo, URDF, forward and inverse kinematics (DH, analytical, DLS) \\
-  \textbf{Programming}                  & Python (NumPy, Matplotlib), C / C++, MATLAB / Simulink, Git, Linux, Docker \\
-  \textbf{Embedded and design}\hspace{1.2em} & ESP32, Arduino, FreeRTOS, UART, I2C, LoRaWAN, Blynk; KiCad, Proteus, Fusion 360, XFLR5 \\
+  \textbf{Robotics}\hspace{2.5em}       & ROS 2, MoveIt, Gazebo, URDF, forward and inverse kinematics (DH, analytical, DLS) \\
+  \textbf{Programming}                  & Python (NumPy, Matplotlib), C / C++, MATLAB / Simulink \\
+  \textbf{Embedded}                     & ESP32, Arduino, FreeRTOS, UART, I2C, SPI, LoRaWAN, Blynk \\
+  \textbf{Tools}                        & Git, Linux, Docker, KiCad, Proteus, Fusion 360, XFLR5 \\
   \textbf{Languages}                    & French (native), English (B2, working proficiency) \\
   \textbf{Interests}                    & Go, martial arts, drawing, crowd psychology and collective behavior \\
 \end{tabularx}

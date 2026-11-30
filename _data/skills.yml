@@ -1,6 +1,8 @@
-- group: Embedded systems
-  items: [Arduino, ESP32, ESP8266, C/C++, UART, I2C, SPI, Bluetooth, BLE, Wi-Fi, LoRaWAN]
 - group: Robotics and control
-  items: [ROS 2, Gazebo, Forward kinematics, Inverse kinematics, OpenCV, NumPy]
-- group: Software and tools
-  items: [Python, MATLAB, Git/GitHub, Docker, Linux, KiCad, XFLR5]
+  items: [ROS 2, MoveIt, Gazebo, URDF, Forward kinematics, Inverse kinematics]
+- group: Programming
+  items: [Python, C/C++, MATLAB/Simulink, NumPy]
+- group: Embedded systems
+  items: [ESP32, ESP8266, Arduino, FreeRTOS, UART, I2C, SPI, Bluetooth, BLE, Wi-Fi, LoRaWAN, Blynk]
+- group: Tools
+  items: [Git/GitHub, Linux, Docker, KiCad, Proteus, Fusion 360, XFLR5]
