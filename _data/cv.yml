@@ -16,7 +16,7 @@ cv:
         location: Benin
         area: Electrical Engineering
         studyType: Engineering degree
-        start_date: "[TODO: start year]"
+        start_date: 2023
         end_date: Present
         highlights: [Currently in the 4th year of a 5-year engineering program.]
       - institution: LTP-PN, Lycée Technique et Professionnel de Porto-Novo
@@ -24,7 +24,9 @@ cv:
         start_date: 2020
         end_date: 2023
         highlights:
-          [CAP (full name to confirm), 2022., DT (full name to confirm), 2023; Very good (Très bien)., Baccalauréat F3, 2023; Very good (Très bien).]
+          - CAP in Electricity (Certificat d'Aptitude Professionnelle), 2022.
+          - DT in Electricity (Diplôme de Technicien), 2023; Very good (Très bien).
+          - Baccalauréat F3 in Electrotechnics, 2023; Very good (Très bien).
     Experience:
       - company: Sirius Space Association
         position: UAV Design Intern
