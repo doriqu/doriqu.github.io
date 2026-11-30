@@ -1,7 +1,6 @@
 # Open items
 
 - `_pages/about.md`: rewrite the three draft biography paragraphs in Donald's own words; provide the master's intake year.
-- `_pages/involvement.md`: add masterclass/workshop topics and numbers if desired; verify the WAAW Foundation UAC Chapter description, MA64 Robotics role/dates/location, and Sirius Aero Lab role/dates/description.
 - `_projects/4_xarm-pick-and-place.md`: confirm vision method and Donald's role; README says YOLO + OpenCV, while older portfolio wording differed.
 - `_projects/3_stanley-controller.md`: confirm test scope and current status.
 - Replace SVG image placeholders in `_projects/4_xarm-pick-and-place.md`, `_projects/3_stanley-controller.md`, `_projects/6_remote-vehicle.md`, `_projects/7_hydraulic-arm.md` with photos/screenshots.
