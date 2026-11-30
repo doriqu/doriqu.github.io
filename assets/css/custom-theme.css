@@ -1944,3 +1944,29 @@ html[data-theme="light"] .theme-icon-moon {
     scroll-behavior: auto !important;
   }
 }
+
+/* Small captioned figures inside a timeline entry (experience deliverables) */
+.entry-figures {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  max-width: 720px;
+  margin: 16px 0 6px;
+}
+.entry-figures figure {
+  margin: 0;
+}
+.entry-figures img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #05090c;
+}
+.entry-figures figcaption {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
