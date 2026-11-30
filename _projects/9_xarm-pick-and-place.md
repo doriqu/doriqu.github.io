@@ -1,4 +1,5 @@
 ---
+published: false # hidden for now; set to true to show it again
 layout: page
 title: "Autonomous Robotic Arm (HiWonder xArm)"
 permalink: /projects/xarm-pick-and-place/
