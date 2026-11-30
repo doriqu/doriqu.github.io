@@ -2,7 +2,5 @@
 
 - `_pages/about.md`: rewrite the three draft biography paragraphs in Donald's own words; provide the master's intake year.
 - `_projects/4_xarm-pick-and-place.md`: confirm vision method and Donald's role; README says YOLO + OpenCV, while older portfolio wording differed.
-- `_projects/3_stanley-controller.md`: confirm test scope and current status.
-- Replace SVG image placeholders in `_projects/4_xarm-pick-and-place.md`, `_projects/3_stanley-controller.md`, `_projects/6_remote-vehicle.md`, `_projects/7_hydraulic-arm.md` with photos/screenshots.
-- `_data/socials.yml`: confirm final LinkedIn URL.
+- Replace SVG image placeholders in `_projects/4_xarm-pick-and-place.md`, `_projects/3_stanley-controller.md` with photos/screenshots.
 - `assets/pdf/CV_Donald_OKE.pdf`: confirm it is the current CV.
