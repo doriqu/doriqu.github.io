@@ -1,5 +1,4 @@
 ---
-swarm: aco
 layout: page
 title: About
 permalink: /
