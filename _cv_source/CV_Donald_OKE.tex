@@ -1,6 +1,6 @@
 % CV - Donald Riquelme Djidjoho OKE
 % One-column, ATS-friendly layout (Jake's Resume style), pdfLaTeX.
-\documentclass[10pt,letterpaper]{article}
+\documentclass[11pt,a4paper]{article}
 
 \usepackage[a4paper,margin=0.5in,top=0.4in,bottom=0.4in]{geometry}
 \usepackage[T1]{fontenc}
@@ -17,11 +17,11 @@
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 \setlength{\tabcolsep}{0pt}
-\linespread{1.02}
+\linespread{0.98}
 
 % Section headings: small caps, rule underneath
 \titleformat{\section}{\large\bfseries\color{accent}\raggedright}{}{0em}{}[\vspace{-3pt}\color{accent}\titlerule]
-\titlespacing*{\section}{0pt}{11pt}{4pt}
+\titlespacing*{\section}{0pt}{9pt}{4pt}
 
 \setlist[itemize]{leftmargin=1.1em,itemsep=0pt,topsep=1pt,parsep=0pt,label=\textbullet}
 
@@ -51,7 +51,7 @@
   Portfolio: \href{https://doriqu.github.io}{doriqu.github.io} \,|\,
   \href{https://github.com/doriqu}{github.com/doriqu} \,|\,
   \href{https://www.linkedin.com/in/donald-oke}{linkedin.com/in/donald-oke} \,|\,
-  Abomey-Calavi, Benin
+  Benin
 \end{center}
 \vspace{-6pt}
 
@@ -63,7 +63,7 @@ teleoperation and human--robot interfaces, and mobile and multi-robot systems.
 \entry{École Polytechnique d'Abomey-Calavi (EPAC), University of Abomey-Calavi}{Abomey-Calavi, Benin}
       {Engineering degree in Electrical Engineering \,·\, currently in 4th year of 5}{Oct 2023 -- expected 2028}
 \begin{itemize}
-  \item \textbf{Average: 80/100} over three years, all credits validated.
+  \item \textbf{Cumulative average: 80/100} over three years.
   \item \textbf{Coursework:} Feedback Control, Sampled-Data Control, Sensors and Instrumentation,
         Power Electronics, AC Machines, Digital and Analog Electronics, Object-Oriented Programming (C++).
 \end{itemize}
@@ -75,16 +75,16 @@ teleoperation and human--robot interfaces, and mobile and multi-robot systems.
 
 %-------------------------------- PROJECTS
 \section{Selected Projects}
-\entry{DOFBOT IK Explorer \normalfont\textit{-- analytical and numerical inverse kinematics of a 5-DOF arm}}
+\entry{DOFBOT IK Explorer \normalfont\textit{-- inverse kinematics of a 5-DOF arm}}
       {2026}
       {Python, NumPy, Matplotlib \,·\, solo project}{\href{https://github.com/doriqu/dofbot-ik-explorer}{github.com/doriqu/dofbot-ik-explorer}}
 \begin{itemize}
-  \item Solved 300/300 random targets with an analytical IK solver derived from the URDF, without the vendor library.
+  \item Solved 300/300 random targets with an analytical IK solver derived from the URDF.
   \item 0.013\,mm median error in 0.87\,ms per call, against 7.8\,mm and 11.8\,ms for a numerical Jacobian solver.
   \item Reached targets behind the robot with a mirror construction; deployed on the physical arm.
 \end{itemize}
 
-\entry{Color Cube Sorter \normalfont\textit{-- automatic conveyor sorting line with camera and IoT dashboard}}
+\entry{Color Cube Sorter \normalfont\textit{-- camera-based conveyor sorting line}}
       {2026}
       {ESP32, C++, FreeRTOS, HSV vision, Blynk \,·\, project lead}{\href{https://github.com/doriqu/color-cube-sorter}{github.com/doriqu/color-cube-sorter}}
 \begin{itemize}
@@ -100,20 +100,21 @@ teleoperation and human--robot interfaces, and mobile and multi-robot systems.
   \item Computed the IK of every grasp and combined planners to clear the wall; final positions within 1\,mm.
 \end{itemize}
 
+\entryone{\textbf{Stanley Path-Tracking Controller} \,·\, ROS 2, Python \,·\, simulation tests, person-following robot}{2026}
+
 %-------------------------------- EXPERIENCE
 \section{Experience}
 \entry{UAV Design Intern}{Aug 2026 -- Sep 2026}
       {Sirius Space Association \,·\, Sèmè City Open Park, Cotonou, Benin}{6 weeks}
 \begin{itemize}
-  \item Long-endurance fixed-wing surveillance drone: aerodynamic and stability analysis (XFLR5), dynamic analysis
-        (MATLAB), motor selection, power budget and battery sizing, electronic schematic (KiCad).
+  \item Fixed-wing surveillance drone: stability (XFLR5), dynamics (MATLAB), power budget, schematic (KiCad).
 \end{itemize}
 
 
 %-------------------------------- LEADERSHIP
 \section{Leadership}
 \entryone{\textbf{Secretary, IEEE UAC Student Branch} -- co-organizes technical workshops}{Sep 2026 -- Present}
-\entryone{\textbf{Head, Industrial Computing Club}, Amicale IGE, EPAC -- leads hands-on embedded-systems sessions}{Apr 2026 -- Present}
+\entryone{\textbf{Head, Industrial Computing Club}, EPAC -- leads embedded-systems sessions}{Apr 2026 -- Present}
 \entryone{\textbf{Member, MA64 Robotics} -- co-organized the first ROS Meetup Benin}{Aug 2026 -- Present}
 
 %-------------------------------- AWARDS
@@ -123,7 +124,7 @@ teleoperation and human--robot interfaces, and mobile and multi-robot systems.
 
 %-------------------------------- SKILLS
 \section{Skills}
-\begin{tabularx}{\linewidth}{@{}p{2.6cm} X@{}}
+\begin{tabularx}{\linewidth}{@{}p{2.9cm} X@{}}
   \textbf{Robotics}     & ROS 2, MoveIt, Gazebo, URDF, forward and inverse kinematics \\
   \textbf{Programming}  & Python (NumPy, Matplotlib), C / C++, MATLAB \\
   \textbf{Embedded}     & ESP32, Arduino, FreeRTOS, UART, I2C, SPI \\
