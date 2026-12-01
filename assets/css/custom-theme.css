@@ -1866,3 +1866,22 @@ html[data-theme="light"] .theme-icon-moon {
     margin-right: 8px;
   }
 }
+
+/* About: small portrait floated in the bio text, which wraps around it. */
+.about-editorial {
+  display: block !important;
+}
+.about-editorial .bio-copy .profile-photo {
+  float: right;
+  width: 150px !important;
+  margin: 6px 0 12px 28px !important;
+}
+.about-editorial .bio-copy .profile-photo img {
+  border-radius: 8px;
+}
+@media (max-width: 899px) {
+  .about-editorial .bio-copy .profile-photo {
+    width: 96px !important;
+    margin: 4px 0 8px 16px !important;
+  }
+}
