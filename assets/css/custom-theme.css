@@ -1787,12 +1787,6 @@ html[data-theme="light"] .theme-icon-moon {
   background: rgb(var(--bg-rgb) / 0.9);
   color: var(--text);
 }
-.aco-stage {
-  overflow: hidden;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  background: var(--surface);
-}
 @media (max-width: 600px) {
   #navbar .navbar-toggler-main {
     display: flex !important;
